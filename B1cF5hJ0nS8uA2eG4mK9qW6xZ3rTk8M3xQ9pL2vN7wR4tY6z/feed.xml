@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>MATT RADIO</title>
+    <link>https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/feed.xml</link>
+    <description>Personal daily AI radio feed</description>
+    <language>ja</language>
+    <itunes:image href="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/radiologo.jpg" />
+    <lastBuildDate>Sat, 05 Dec 2026 19:35:17 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-05 夜版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。昼の予報から、変更はありません。これから6時間は、雨の予報はありません。高鍋のニュースです。高鍋で有機農業に関心を持ってもらうため、マルシェなどの催しが開かれました。高鍋で開かれたジェイエイみやざき農機ビッ 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_1935_night.mp3" length="286511" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_1935_night.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 19:35:17 +0900</pubDate>
+      <itunes:duration>41</itunes:duration>
+    </item>
+    <item>
+      <title>2026-12-05 昼版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。朝の予報から、変更はありません。これから6時間は、雨の予報はありません。鴨川のニュースです。館山市の1月ホテル単価は18,766円・前年比+28.7%｜房総南部5市町の冬の山を確定月で読む。 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_1343_noon.mp3" length="254319" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_1343_noon.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 13:43:30 +0900</pubDate>
+      <itunes:duration>37</itunes:duration>
+    </item>
+    <item>
+      <title>2026-12-05 朝版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。今日の午前は快晴です。気温は13度から16度、降水確率は0パーセントです。今日の午後は快晴です。気温は16度から17度、降水確率は0パーセントです。今日の日の出は6時32分、日の入りは16時27分です。今日 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_0743_morning.mp3" length="656961" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261205_0743_morning.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 07:43:20 +0900</pubDate>
+      <itunes:duration>95</itunes:duration>
+    </item>
+  </channel>
+</rss>
