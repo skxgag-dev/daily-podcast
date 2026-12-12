@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>MATT RADIO</title>
+    <link>https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/feed.xml</link>
+    <description>Personal daily AI radio feed</description>
+    <language>ja</language>
+    <itunes:image href="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/radiologo.jpg" />
+    <lastBuildDate>Sat, 12 Dec 2026 12:16:29 +0900</lastBuildDate>
+    <item>
+      <title>2026-12-12 昼版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。今日の午後は晴れです。気温は15度から17度、降水確率は43パーセントです。今日の夜は晴れです。気温は10度から14度、降水確率は10パーセントです。明日は弱い雨です。気温は9度から13度、降水確率は46パ 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261212_1216_noon.mp3" length="483628" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261212_1216_noon.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 12:16:29 +0900</pubDate>
+      <itunes:duration>70</itunes:duration>
+    </item>
+    <item>
+      <title>2026-12-11 夜版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。明日の降水確率は、朝の予報の22パーセントから47パーセントに上がりました。これから6時間は、雨の予報はありません。鴨川のニュースです。千葉県鴨川市とさとふる、二度の台風で屋根を失ったワタレイスタジアムの再 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261211_1809_night.mp3" length="258427" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261211_1809_night.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 18:09:00 +0900</pubDate>
+      <itunes:duration>37</itunes:duration>
+    </item>
+    <item>
+      <title>2026-12-11 朝版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。今日の午前は晴れです。気温は9度から13度、降水確率は4パーセントです。今日の午後はくもりです。気温は13度から14度、降水確率は0パーセントです。今日の日の出は6時37分、日の入りは16時27分です。今日 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261211_0829_morning.mp3" length="620348" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20261211_0829_morning.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 08:29:45 +0900</pubDate>
+      <itunes:duration>89</itunes:duration>
+    </item>
+  </channel>
+</rss>
