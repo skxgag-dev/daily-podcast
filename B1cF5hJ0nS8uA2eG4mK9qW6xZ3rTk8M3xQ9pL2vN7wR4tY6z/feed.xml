@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>MATT RADIO</title>
+    <link>https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/feed.xml</link>
+    <description>Personal daily AI radio feed</description>
+    <language>ja</language>
+    <itunes:image href="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/radiologo.jpg" />
+    <lastBuildDate>Sat, 02 Jan 2027 17:30:35 +0900</lastBuildDate>
+    <item>
+      <title>2027-01-02 夜版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。昼の予報から、変更はありません。これから6時間は、雨の予報はありません。 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_1730_night.mp3" length="147460" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_1730_night.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 17:30:35 +0900</pubDate>
+      <itunes:duration>21</itunes:duration>
+    </item>
+    <item>
+      <title>2027-01-02 昼版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。朝の予報から、変更はありません。これから6時間は、雨の予報はありません。 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_1223_noon.mp3" length="148877" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_1223_noon.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 12:23:21 +0900</pubDate>
+      <itunes:duration>22</itunes:duration>
+    </item>
+    <item>
+      <title>2027-01-02 朝版 鴨川の天気とニュース</title>
+      <description>鴨川には、濃霧注意報が出ています。今日の午前は快晴です。気温は5度から8度、降水確率は0パーセントです。風が強く、最大10メートルの予報です。今日の午後は快晴です。気温は8度、降水確率は0パーセントです。風が強く、最大10メートルの予報です 天気データ: Open-Meteo.com (CC BY 4.0) / 警報・注意報: 気象庁</description>
+      <enclosure url="https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_0527_morning.mp3" length="581477" type="audio/mpeg" />
+      <guid isPermaLink="true">https://skxgag-dev.github.io/daily-podcast/B1cF5hJ0nS8uA2eG4mK9qW6xZ3rTk8M3xQ9pL2vN7wR4tY6z/episodes/20270102_0527_morning.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 05:27:56 +0900</pubDate>
+      <itunes:duration>84</itunes:duration>
+    </item>
+  </channel>
+</rss>
